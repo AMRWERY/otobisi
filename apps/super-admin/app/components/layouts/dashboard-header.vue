@@ -76,10 +76,10 @@
         <template #header>
           <div class="px-3 py-2">
             <p class="text-xs font-bold text-slate-900 dark:text-white">
-              Karim El-Masry
+              Amr Mohamed
             </p>
             <p class="text-[11px] text-slate-400 truncate font-mono">
-              karim@otobisi.eg
+              amr@otobisi.eg
             </p>
           </div>
         </template>
