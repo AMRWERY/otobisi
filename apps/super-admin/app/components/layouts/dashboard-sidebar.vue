@@ -139,18 +139,6 @@
     <div
       class="shrink-0 p-2.5 space-y-1.5 border-t border-slate-100 dark:border-slate-800"
     >
-      <nuxt-link-locale
-        to=""
-        :class="[
-          'flex items-center rounded-xl text-xs font-medium text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800/60 transition-colors',
-          compact ? 'justify-center h-10' : 'gap-3 px-3 py-2',
-        ]"
-        :aria-label="compact ? 'Help' : undefined"
-      >
-        <Icon name="ph:question" class="w-4 h-4 shrink-0" />
-        <span v-if="!compact">Help</span>
-      </nuxt-link-locale>
-
       <div
         class="p-2 rounded-xl border bg-slate-50 dark:bg-[#131D2F] border-slate-200/80 dark:border-slate-800 flex items-center gap-2.5 mt-2"
         :class="compact ? 'justify-center' : ''"
@@ -244,6 +232,7 @@ watch(compact, () => (tip.value = null));
 // Badges are placeholders until live counts exist
 const navItems: NavItem[] = [
   { label: "Overview", icon: "ph:squares-four-bold", to: "/" },
+  { label: "Analytics", icon: "ph:chart-line-up", to: "/analytics" },
   { label: "Companies", icon: "ph:buildings", to: "/companies" },
   {
     label: "Fleet & Routes",
