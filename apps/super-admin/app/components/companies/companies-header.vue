@@ -13,25 +13,22 @@
     </div>
 
     <div class="flex items-center gap-2.5 shrink-0">
-      <button
-        type="button"
-        class="px-3.5 py-2 rounded-xl border text-xs font-semibold shadow-2xs flex items-center gap-2 transition-colors bg-white dark:bg-[#0E1726] border-slate-200 dark:border-slate-800 hover:bg-slate-50 dark:hover:bg-slate-800 text-slate-700 dark:text-slate-200"
+      <VButton
+        variant="unstyled"
+        icon="ph:export-bold"
+        icon-class="text-slate-400"
+        :custom-class="SA_BTN_OUTLINE"
       >
-        <Icon name="ph:export-bold" class="w-3.5 h-3.5 text-slate-400" />
-        <span>Export CSV</span>
-      </button>
+        Export CSV
+      </VButton>
 
-      <button
-        type="button"
-        class="px-4 py-2 bg-[#5D5FEF] hover:bg-[#4E50E6] text-white text-xs font-semibold rounded-xl shadow-xs flex items-center gap-1.5 transition-all active:scale-98"
+      <VButton
+        variant="unstyled"
+        icon="ph:plus-bold"
+        :custom-class="SA_BTN_PRIMARY"
       >
-        <Icon name="ph:plus-bold" class="w-3.5 h-3.5" />
-        <span>Add company</span>
-      </button>
+        Add company
+      </VButton>
     </div>
   </div>
 </template>
-
-<script lang="ts" setup>
-
-</script>

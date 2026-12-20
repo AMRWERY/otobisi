@@ -12,19 +12,15 @@
       </p>
     </div>
 
-    <!-- Date Dropdown -->
-    <div class="relative">
-      <button
-        class="px-3 py-1.5 rounded-xl border text-xs font-semibold flex items-center gap-2 shadow-2xs hover:border-slate-300 transition-colors bg-white dark:bg-[#0E1726] border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-200"
-      >
-        <Icon name="ph:calendar-blank" class="w-3.5 h-3.5 text-slate-400" />
-        <span>Last 30 Days</span>
-        <Icon name="ph:caret-down" class="w-3 h-3 text-slate-400" />
-      </button>
-    </div>
+    <!-- Date range -->
+    <VButton
+      variant="unstyled"
+      icon="ph:calendar-blank"
+      icon-class="text-slate-400"
+      icon-right="ph:caret-down"
+      :custom-class="SA_BTN_OUTLINE"
+    >
+      Last 30 Days
+    </VButton>
   </div>
 </template>
-
-<script lang="ts" setup>
-
-</script>

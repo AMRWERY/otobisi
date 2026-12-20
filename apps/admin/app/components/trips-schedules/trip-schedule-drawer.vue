@@ -64,41 +64,17 @@
               </div>
 
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                <div class="space-y-1">
-                  <span class="text-[10px] uppercase font-bold text-text-muted"
-                    >Origin Station</span
-                  >
-                  <select
-                    v-model="form.origin"
-                    class="w-full px-3 py-2 rounded-lg bg-surface-1 dark:bg-surface-2/50 border border-border text-xs text-text-primary focus:outline-none focus:border-accent-500 transition-colors"
-                  >
-                    <option
-                      v-for="station in originStations"
-                      :key="station"
-                      :value="station"
-                    >
-                      {{ station }}
-                    </option>
-                  </select>
-                </div>
+                <VFormSelect
+                  v-model="form.origin"
+                  label="Origin Station"
+                  :options="originStations"
+                />
 
-                <div class="space-y-1">
-                  <span class="text-[10px] uppercase font-bold text-text-muted"
-                    >Destination Terminal</span
-                  >
-                  <select
-                    v-model="form.destination"
-                    class="w-full px-3 py-2 rounded-lg bg-surface-1 dark:bg-surface-2/50 border border-border text-xs text-text-primary focus:outline-none focus:border-accent-500 transition-colors"
-                  >
-                    <option
-                      v-for="station in destinationStations"
-                      :key="station"
-                      :value="station"
-                    >
-                      {{ station }}
-                    </option>
-                  </select>
-                </div>
+                <VFormSelect
+                  v-model="form.destination"
+                  label="Destination Terminal"
+                  :options="destinationStations"
+                />
               </div>
             </div>
 
@@ -140,21 +116,11 @@
 
             <!-- Bus & Vehicle Assignment -->
             <div class="space-y-2">
-              <label class="text-[11px] font-bold text-text-primary block">
-                Bus & Vehicle Assignment
-              </label>
-              <select
+              <VFormSelect
                 v-model="form.vehicle"
-                class="w-full px-3 py-2 rounded-lg bg-surface-1 dark:bg-surface-2/50 border border-border text-xs text-text-primary focus:outline-none focus:border-accent-500"
-              >
-                <option
-                  v-for="bus in vehicleOptions"
-                  :key="bus.value"
-                  :value="bus.value"
-                >
-                  {{ bus.label }}
-                </option>
-              </select>
+                label="Bus & Vehicle Assignment"
+                :options="vehicleOptions"
+              />
               <div
                 class="flex items-center gap-1.5 text-[11px] text-emerald-700 dark:text-emerald-400 font-medium pt-0.5"
               >

@@ -29,19 +29,11 @@
       </div>
 
       <!-- Target Chassis / Vehicle Model -->
-      <div class="space-y-1">
-        <label class="text-[11px] font-bold text-text-muted uppercase">
-          Target Chassis / Vehicle Model
-        </label>
-        <select
-          v-model="form.chassis"
-          class="w-full px-3 py-2 rounded-xl bg-surface-1 dark:bg-surface-2/40 border border-border text-xs text-text-primary focus:outline-none focus:border-accent-500 font-medium transition-colors"
-        >
-          <option v-for="c in chassisOptions" :key="c" :value="c">
-            {{ c }}
-          </option>
-        </select>
-      </div>
+      <VFormSelect
+        v-model="form.chassis"
+        label="Target Chassis / Vehicle Model"
+        :options="chassisOptions"
+      />
 
       <!-- Fleet Service Class -->
       <div class="space-y-1.5">

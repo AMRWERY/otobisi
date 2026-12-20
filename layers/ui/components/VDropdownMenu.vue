@@ -55,7 +55,7 @@
               class="w-4 h-4 shrink-0"
               :class="item.iconClass ?? 'text-[#EA580C]'"
             />
-            <span class="flex-1">{{ item.label }}</span>
+            <span class="flex-1 text-start">{{ item.label }}</span>
             <span
               v-if="item.badge != null"
               class="w-4 h-4 rounded-full bg-orange-100 dark:bg-orange-950 text-[#EA580C] text-[10px] font-bold flex items-center justify-center"

@@ -3,7 +3,10 @@ export interface StatItem {
   icon: string;
   value: string;
   unit?: string;
-  change: string;
+  /** Percent change, shown as a trend badge */
+  delta?: number;
+  /** Context text next to the badge, e.g. "+4 this month" */
+  footer?: string;
 }
 
 export interface ActivityItem {

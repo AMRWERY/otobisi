@@ -122,10 +122,11 @@ const columns: TableColumn[] = [
 function actionItems(company: Company): DropdownItem[] {
   const items: DropdownItem[] = [
     {
-      type: "button",
+      type: "link",
       label: "View details",
+      to: `/companies/${company.slug}`,
       icon: "ph:eye-bold",
-      onClick: () => emit("action", "view", company),
+      iconClass: "text-slate-400",
     },
   ];
   if (company.status !== "active") {

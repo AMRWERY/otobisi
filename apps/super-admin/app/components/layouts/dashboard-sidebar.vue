@@ -20,16 +20,16 @@
       :class="compact ? 'justify-center' : 'justify-between'"
     >
       <!-- Collapsed: the logo tile expands the sidebar -->
-      <button
+      <VButton
         v-if="compact"
-        type="button"
-        :class="logoTileClass"
+        variant="unstyled"
+        :custom-class="logoTileClass"
         title="Expand sidebar"
         aria-label="Expand sidebar"
         @click="toggleCollapse"
       >
         <img src="/svg/otobisi-logo.svg" alt="otobisi-logo" class="w-8 h-8" />
-      </button>
+      </VButton>
 
       <template v-else>
         <div class="flex items-center gap-3 min-w-0">
@@ -62,25 +62,29 @@
         </div>
 
         <!-- Mobile: close drawer -->
-        <button
-          type="button"
-          class="lg:hidden p-1.5 rounded-lg text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors cursor-pointer"
-          title="Close sidebar"
-          @click="closeMobile"
-        >
-          <Icon name="ph:x-bold" class="w-4 h-4" />
-        </button>
+        <div class="lg:hidden">
+          <VButton
+            variant="unstyled"
+            icon="ph:x-bold"
+            :custom-class="SA_BTN_ICON"
+            title="Close sidebar"
+            aria-label="Close sidebar"
+            @click="closeMobile"
+          />
+        </div>
 
         <!-- Desktop: collapse -->
-        <button
-          type="button"
-          class="hidden lg:flex p-1.5 rounded-lg text-slate-400 hover:text-slate-900 dark:hover:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800/60 transition-colors cursor-pointer"
-          title="Collapse sidebar"
-          aria-label="Collapse sidebar"
-          @click="toggleCollapse"
-        >
-          <Icon name="ph:caret-double-left" class="w-4 h-4 rtl:rotate-180" />
-        </button>
+        <div class="hidden lg:block">
+          <VButton
+            variant="unstyled"
+            icon="ph:caret-double-left"
+            icon-class="rtl:rotate-180"
+            :custom-class="SA_BTN_ICON"
+            title="Collapse sidebar"
+            aria-label="Collapse sidebar"
+            @click="toggleCollapse"
+          />
+        </div>
       </template>
     </div>
 

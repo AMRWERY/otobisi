@@ -16,79 +16,56 @@
 
     <!-- Event × channel matrix -->
     <div class="border border-border/80 rounded-xl overflow-hidden">
-      <div class="overflow-x-auto">
-        <table class="w-full text-xs min-w-[560px]">
-          <thead>
-            <tr
-              class="bg-surface-1/60 dark:bg-surface-2/10 border-b border-border/80"
+      <VTable
+        :columns="notificationColumns"
+        :rows="SETTINGS_NOTIFICATION_EVENTS"
+        row-key="key"
+        density="comfortable"
+        min-width-class="min-w-[560px]"
+      >
+        <template v-for="channel in SETTINGS_NOTIFICATION_CHANNELS" :key="channel.key" #[`header-${channel.key}`]>
+          <span class="inline-flex flex-col items-center gap-0.5">
+            <Icon :name="channel.icon" class="w-3.5 h-3.5" />
+            {{ channel.label }}
+          </span>
+        </template>
+
+        <template #cell-event="{ row }">
+          <div class="flex items-center gap-2.5">
+            <div
+              :class="[
+                'w-7 h-7 rounded-lg flex items-center justify-center shrink-0',
+                row.iconClass,
+              ]"
             >
-              <th
-                scope="col"
-                class="py-2.5 px-3 text-start text-[10px] font-mono uppercase tracking-wider text-text-muted font-bold"
-              >
-                Event
-              </th>
-              <th
-                v-for="channel in SETTINGS_NOTIFICATION_CHANNELS"
-                :key="channel.key"
-                scope="col"
-                class="py-2.5 px-2 text-center text-[10px] font-mono uppercase tracking-wider text-text-muted font-bold w-20"
-              >
-                <span class="inline-flex flex-col items-center gap-0.5">
-                  <Icon :name="channel.icon" class="w-3.5 h-3.5" />
-                  {{ channel.label }}
+              <Icon :name="row.icon" class="w-4 h-4" />
+            </div>
+            <div class="leading-tight">
+              <div class="flex items-center gap-1.5 font-bold text-text-primary">
+                {{ row.label }}
+                <span
+                  v-if="row.critical"
+                  class="px-1.5 rounded text-[9px] font-mono font-bold bg-rose-50 text-rose-700 dark:bg-rose-500/15 dark:text-rose-300"
+                >
+                  CRITICAL
                 </span>
-              </th>
-            </tr>
-          </thead>
-          <tbody class="divide-y divide-border/50">
-            <tr
-              v-for="event in SETTINGS_NOTIFICATION_EVENTS"
-              :key="event.key"
-              class="hover:bg-surface-1/50 dark:hover:bg-surface-2/10 transition-colors"
-            >
-              <td class="py-3 px-3">
-                <div class="flex items-center gap-2.5">
-                  <div
-                    :class="[
-                      'w-7 h-7 rounded-lg flex items-center justify-center shrink-0',
-                      event.iconClass,
-                    ]"
-                  >
-                    <Icon :name="event.icon" class="w-4 h-4" />
-                  </div>
-                  <div class="leading-tight">
-                    <div class="flex items-center gap-1.5 font-bold text-text-primary">
-                      {{ event.label }}
-                      <span
-                        v-if="event.critical"
-                        class="px-1.5 rounded text-[9px] font-mono font-bold bg-rose-50 text-rose-700 dark:bg-rose-500/15 dark:text-rose-300"
-                      >
-                        CRITICAL
-                      </span>
-                    </div>
-                    <div class="text-[11px] text-text-muted">
-                      {{ event.description }}
-                    </div>
-                  </div>
-                </div>
-              </td>
-              <td
-                v-for="channel in SETTINGS_NOTIFICATION_CHANNELS"
-                :key="channel.key"
-                class="py-3 px-2 text-center"
-              >
-                <div class="flex justify-center">
-                  <VSwitchButton
-                    v-model="form.notifications[event.key][channel.key]"
-                    :label="`${event.label} via ${channel.label}`"
-                  />
-                </div>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-      </div>
+              </div>
+              <div class="text-[11px] text-text-muted">
+                {{ row.description }}
+              </div>
+            </div>
+          </div>
+        </template>
+
+        <template v-for="channel in SETTINGS_NOTIFICATION_CHANNELS" :key="channel.key" #[`cell-${channel.key}`]="{ row }">
+          <div class="flex justify-center">
+            <VSwitchButton
+              v-model="form.notifications[row.key as NotificationEventKey][channel.key]"
+              :label="`${row.label} via ${channel.label}`"
+            />
+          </div>
+        </template>
+      </VTable>
     </div>
 
     <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
@@ -159,10 +136,21 @@
 </template>
 
 <script lang="ts" setup>
-import type { SettingsForm } from "~/types/settings";
+import type { TableColumn } from "~/types/VTable";
+import type { NotificationEventKey, SettingsForm } from "~/types/settings";
 
 // The page's reactive form; fields are edited in place
 const form = defineModel<SettingsForm>({ required: true });
+
+const notificationColumns: TableColumn[] = [
+  { key: "event", label: "Event" },
+  ...SETTINGS_NOTIFICATION_CHANNELS.map((channel) => ({
+    key: channel.key,
+    label: channel.label,
+    align: "center" as const,
+    headerClass: "w-20",
+  })),
+];
 
 const enabledCount = computed(() =>
   Object.values(form.value.notifications).reduce(

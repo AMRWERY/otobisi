@@ -6,6 +6,8 @@ export type CompanyAction = "view" | "approve" | "reject";
 
 export interface Company {
   id: number;
+  /** URL segment, e.g. "gobus-egypt" */
+  slug: string;
   name: string;
   initials: string;
   avatarClass: string;
@@ -21,3 +23,29 @@ export interface CompanyFilterTabItem {
   label: string;
   count: number;
 }
+
+export type PayoutStatus = "Pending" | "Paid";
+
+export interface PayoutRecord {
+  id: number;
+  period: string;
+  grossVolume: number;
+  fee: number;
+  netPayout: number;
+  status: PayoutStatus;
+}
+
+export type TripStatus = "Boarding" | "In Transit" | "Scheduled";
+
+export interface ScheduledTrip {
+  id: number;
+  tripId: string;
+  route: string;
+  departure: string;
+  bookedSeats: number;
+  totalSeats: number;
+  percentage: number;
+  status: TripStatus;
+}
+
+export type CompanyDetailsTab = "overview" | "trips" | "bookings" | "payouts";
