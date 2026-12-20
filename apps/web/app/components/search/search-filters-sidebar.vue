@@ -330,7 +330,7 @@
 </template>
 
 <script lang="ts" setup>
-import type { FilterState } from "~/types/search/results";
+import type { FilterState } from "~/types/search";
 
 const props = withDefaults(
   defineProps<{

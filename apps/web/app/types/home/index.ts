@@ -20,3 +20,20 @@ export interface Corridor {
   distance: string;
   routesCount: number;
 }
+
+export interface OperatorBadge {
+  name: string;
+  desc: string;
+  icon: string;
+  iconColor: string;
+  bgColor: string;
+}
+
+export interface PopularRoute {
+  id: number;
+  from: string;
+  to: string;
+  duration: string;
+  trips: string;
+  price: number;
+}

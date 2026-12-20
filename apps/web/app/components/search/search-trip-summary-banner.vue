@@ -130,7 +130,7 @@
 </template>
 
 <script lang="ts" setup>
-import type { Trip } from "~/types/search/results";
+import type { Trip } from "~/types/search";
 
 defineProps<{
   trip: Trip;

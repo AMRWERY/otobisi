@@ -41,7 +41,7 @@
 </template>
 
 <script lang="ts" setup>
-import type { OperatorBadge } from "~/types/home/fleet-coverage";
+import type { OperatorBadge } from "~/types/home";
 
 const operators = ref<OperatorBadge[]>([
   {

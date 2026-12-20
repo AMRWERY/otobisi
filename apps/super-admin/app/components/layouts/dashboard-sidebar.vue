@@ -179,13 +179,7 @@
 </template>
 
 <script lang="ts" setup>
-interface NavItem {
-  label: string;
-  icon: string;
-  to: string;
-  iconClass?: string;
-  badge?: string;
-}
+import type { NavItem } from "~/types/layouts";
 
 const route = useRoute();
 const localePath = useLocalePath();

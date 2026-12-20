@@ -24,8 +24,7 @@
           placeholder="Search companies, bookings, users..."
           class="w-full ps-9 pe-8 py-1.5 rounded-lg border text-xs outline-none transition-colors bg-slate-50 dark:bg-[#0A101D] border-slate-200 dark:border-slate-800 text-slate-800 dark:text-slate-200 placeholder:text-slate-400 dark:placeholder:text-slate-500 focus:bg-white dark:focus:bg-[#0A101D] focus:border-indigo-600 dark:focus:border-indigo-500"
         />
-        <span
-          class="absolute end-2.5 top-1.5 text-xs font-mono text-slate-400"
+        <span class="absolute end-2.5 top-1.5 text-xs font-mono text-slate-400"
           >/</span
         >
       </div>

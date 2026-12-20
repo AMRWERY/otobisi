@@ -86,7 +86,7 @@
 </template>
 
 <script lang="ts" setup>
-import type { SeatItem, SeatRow } from "~/types/search/seats";
+import type { SeatItem, SeatRow } from "~/types/search";
 import type { StepItem } from "~/types/shared/VStepper";
 
 const route = useRoute();

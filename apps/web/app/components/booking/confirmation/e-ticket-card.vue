@@ -402,7 +402,7 @@
 
 <script lang="ts" setup>
 import { useQRCode } from "@vueuse/integrations/useQRCode";
-import type { Trip } from "~/types/search/results";
+import type { Trip } from "~/types/search";
 
 const props = withDefaults(
   defineProps<{

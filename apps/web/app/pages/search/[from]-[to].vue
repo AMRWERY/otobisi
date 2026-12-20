@@ -371,7 +371,7 @@
 </template>
 
 <script lang="ts" setup>
-import type { Trip, FilterState } from "~/types/search/results";
+import type { Trip, FilterState } from "~/types/search";
 
 const route = useRoute();
 const router = useRouter();

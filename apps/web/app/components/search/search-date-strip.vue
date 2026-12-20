@@ -56,7 +56,7 @@
 </template>
 
 <script lang="ts" setup>
-import type { DateFareItem } from "~/types/search/results";
+import type { DateFareItem } from "~/types/search";
 
 const props = withDefaults(
   defineProps<{

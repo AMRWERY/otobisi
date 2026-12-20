@@ -1,4 +1,4 @@
-import type { Trip } from "~/types/search/results";
+import type { Trip } from "~/types/search";
 
 export const defaultTrips: Trip[] = [
   {

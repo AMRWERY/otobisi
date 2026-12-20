@@ -61,7 +61,7 @@
 </template>
 
 <script lang="ts" setup>
-import type { FilterTab } from "~/types/booking/bookings-filter-bar";
+import type { FilterTab } from "~/types/booking";
 
 withDefaults(
   defineProps<{
