@@ -45,7 +45,7 @@
 </template>
 
 <script lang="ts" setup>
-import type { Model } from "~/types/shared/VCheckboxInput";
+import type { Model } from "~/types/VCheckboxInput";
 
 const props = withDefaults(
   defineProps<{

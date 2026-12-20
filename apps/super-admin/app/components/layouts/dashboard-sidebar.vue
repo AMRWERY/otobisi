@@ -28,20 +28,31 @@
         aria-label="Expand sidebar"
         @click="toggleCollapse"
       >
-        <img src="/svg/otobisi-logo.svg" alt="otobisi-logo" class="w-8 h-8">
+        <img src="/svg/otobisi-logo.svg" alt="otobisi-logo" class="w-8 h-8" />
       </button>
 
       <template v-else>
         <div class="flex items-center gap-3 min-w-0">
           <div :class="logoTileClass">
-            <img src="/svg/otobisi-logo.svg" alt="otobisi-logo" class="w-8 h-8">
+            <img
+              src="/svg/otobisi-logo.svg"
+              alt="otobisi-logo"
+              class="w-8 h-8"
+            />
           </div>
-          <div class="leading-tight truncate">
-            <div
-              class="text-sm font-bold tracking-tight text-slate-900 dark:text-white"
-            >
-              Otobisi
+          <div class="flex flex-col">
+            <div class="flex items-baseline gap-1">
+              <span
+                class="text-xl font-black tracking-tight text-text-primary group-hover:text-[#EA580C] transition-colors"
+              >
+                Otobisi<span class="text-[#EA580C]">.</span>
+              </span>
             </div>
+            <!-- <span
+              class="text-[10px] text-text-muted font-medium leading-none mt-0.5"
+            >
+              Egypt Intercity Transit
+            </span> -->
             <span
               class="inline-block px-1.5 py-0.2 rounded text-[10px] font-bold font-mono uppercase bg-indigo-500/15 text-[#5D5FEF] mt-0.5"
             >
@@ -228,7 +239,7 @@ watch(compact, () => (tip.value = null));
 // Badges are placeholders until live counts exist
 const navItems: NavItem[] = [
   { label: "Overview", icon: "ph:squares-four-bold", to: "/" },
-  { label: "Companies", icon: "ph:buildings", to: "" },
+  { label: "Companies", icon: "ph:buildings", to: "/companies" },
   {
     label: "Fleet & Routes",
     icon: "ph:git-fork",

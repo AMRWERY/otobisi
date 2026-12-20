@@ -145,8 +145,8 @@
 </template>
 
 <script lang="ts" setup>
-import type { DropdownItem } from "~/types/shared/VDropdownMenu";
-import type { TableColumn, TableSort } from "~/types/shared/VTable";
+import type { DropdownItem } from "~/types/VDropdownMenu";
+import type { TableColumn, TableSort } from "~/types/VTable";
 import type { TeamHubKey, TeamMember, TeamRoleKey } from "~/types/team";
 
 const props = defineProps<{

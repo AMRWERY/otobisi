@@ -23,7 +23,7 @@ otobisi/
 Root scripts: `dev:web|admin|super-admin` (`turbo run dev --filter=@otobisi/<app>`), `build:*`, `build`, `lint`, `clean`. App `dev` = `nuxt dev --port=N`. `.npmrc`: `shamefully-hoist=false`, `strict-peer-dependencies=false`, `auto-install-peers=true`. `packageManager` pinned.
 
 ## Layer split
-**@otobisi/ui**: `components/shared/V*.vue` and their `types/shared/*`; `main.css`, `tailwind.css`; Tailwind config (theme tokens, `surface/text/border` CSS-var colors, RTL plugin, icon safelist); theme and locale view-transition CSS.
+**@otobisi/ui**: `components/shared/V*.vue` and their `types/*`; `main.css`, `tailwind.css`; Tailwind config (theme tokens, `surface/text/border` CSS-var colors, RTL plugin, icon safelist); theme and locale view-transition CSS.
 
 **@otobisi/core**: module list (tailwind, pinia, i18n, vee-validate, vueuse, supabase with `redirect: false`, icon); i18n strategy `prefix` + locales en/ar; vee-validate plugin; `typeCheck: false`; composables `useTheme`, `useLocaleSwitch`, `useToast`; theme-init head script (no-flash dark mode).
 

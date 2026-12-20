@@ -78,7 +78,7 @@
 </template>
 
 <script lang="ts" setup>
-import type { TableColumn } from "~/types/shared/VTable";
+import type { TableColumn } from "~/types/VTable";
 import type { OccupancyRank } from "~/types/report";
 
 defineProps<{

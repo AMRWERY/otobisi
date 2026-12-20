@@ -90,7 +90,7 @@
 </template>
 
 <script lang="ts" setup>
-import type { TableColumn, TableSort } from "~/types/shared/VTable";
+import type { TableColumn, TableSort } from "~/types/VTable";
 import type { RevenueTrip } from "~/types/revenue";
 
 const props = defineProps<{

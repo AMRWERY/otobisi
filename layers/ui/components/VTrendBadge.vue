@@ -15,7 +15,7 @@
 </template>
 
 <script lang="ts" setup>
-import type { Tone } from "~/types/shared/VTrendBadge";
+import type { Tone } from "~/types/VTrendBadge";
 
 const props = defineProps<{
   /** Percent change; sets the tone (and the text) unless overridden */

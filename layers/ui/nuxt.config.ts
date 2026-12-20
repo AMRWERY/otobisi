@@ -3,7 +3,7 @@ import { fileURLToPath } from "node:url";
 const currentDir = fileURLToPath(new URL(".", import.meta.url));
 
 export default defineNuxtConfig({
-  // Lets every app and layer file import the shared UI types as "~/types/shared/<Name>"
+  // Lets every app and layer file import the shared UI types as "~/types/<Name>"
   alias: {
     "~/types/shared": `${currentDir}types/shared`,
   },

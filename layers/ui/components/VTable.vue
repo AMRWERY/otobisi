@@ -155,7 +155,7 @@ import type {
   TableColumn,
   TableRowKey,
   TableSort,
-} from "~/types/shared/VTable";
+} from "~/types/VTable";
 
 const props = withDefaults(
   defineProps<{

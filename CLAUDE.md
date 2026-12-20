@@ -32,7 +32,7 @@ Each app does `extends: ["@otobisi/ui", "@otobisi/core"]` and depends on both vi
 
 **Rules for layers:**
 - Shared code goes in a layer; app-specific code (pages, domain components, SEO, stores, services) stays in the app.
-- **Never use the `~` alias inside `layers/**`** — in a layer it resolves to the consuming app's srcDir. Use relative imports. Apps import ui types as `@otobisi/ui/types/shared/<Name>`.
+- **Never use the `~` alias inside `layers/**`** — in a layer it resolves to the consuming app's srcDir. Use relative imports. Apps import ui types as `@otobisi/ui/types/<Name>`.
 - Apps and layers keep their own dependencies in their own `package.json` (`shamefully-hoist=false`); a module or package used by layer code must be a dependency of that layer.
 
 ## Architecture

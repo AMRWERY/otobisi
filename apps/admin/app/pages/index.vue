@@ -87,7 +87,7 @@
 </template>
 
 <script lang="ts" setup>
-import type { DropdownItem } from "~/types/shared/VDropdownMenu";
+import type { DropdownItem } from "~/types/VDropdownMenu";
 
 const toast = useToast();
 
