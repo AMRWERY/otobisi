@@ -240,9 +240,8 @@ const navItems: NavItem[] = [
     to: "",
     iconClass: "rotate-90",
   },
-  { label: "Bookings", icon: "ph:ticket", to: "" },
+  { label: "Bookings", icon: "ph:ticket", to: "", badge: "12" },
   { label: "Settlements", icon: "ph:money-wavy", to: "" },
   { label: "Approvals", icon: "ph:folder-user", to: "", badge: "7" },
-  { label: "Settings", icon: "ph:gear", to: "" },
 ];
 </script>
