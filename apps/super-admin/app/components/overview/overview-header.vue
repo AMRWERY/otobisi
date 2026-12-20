@@ -24,3 +24,7 @@
     </VButton>
   </div>
 </template>
+
+<script setup lang="ts">
+import { SA_BTN_OUTLINE } from "~/utils/ui";
+</script>

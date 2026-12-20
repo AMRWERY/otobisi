@@ -20,6 +20,7 @@
 </template>
 
 <script setup lang="ts">
+import { SA_INPUT_BOX, SA_INPUT_TEXT } from "~/utils/ui";
 import type { CompanyFilterTab, CompanyFilterTabItem } from "~/types/company";
 
 defineProps<{ tabs: CompanyFilterTabItem[] }>();

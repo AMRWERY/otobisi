@@ -140,7 +140,7 @@
       class="shrink-0 p-2.5 space-y-1.5 border-t border-slate-100 dark:border-slate-800"
     >
       <nuxt-link-locale
-        to="/help"
+        to=""
         :class="[
           'flex items-center rounded-xl text-xs font-medium text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 hover:bg-slate-50 dark:hover:bg-slate-800/60 transition-colors',
           compact ? 'justify-center h-10' : 'gap-3 px-3 py-2',
@@ -194,6 +194,7 @@
 </template>
 
 <script lang="ts" setup>
+import { SA_BTN_ICON } from "~/utils/ui";
 import type { NavItem } from "~/types/layouts";
 
 const route = useRoute();

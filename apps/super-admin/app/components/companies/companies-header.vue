@@ -32,3 +32,7 @@
     </div>
   </div>
 </template>
+
+<script setup lang="ts">
+import { SA_BTN_OUTLINE, SA_BTN_PRIMARY } from "~/utils/ui";
+</script>
