@@ -71,13 +71,13 @@
         Capacity:
         <strong class="text-text-primary">{{ capacity }} Passengers</strong>
       </span>
-      <NuxtLinkLocale
+      <nuxt-link-locale
         to="/seat-maps"
         class="text-accent-700 dark:text-accent-300 font-bold hover:underline flex items-center gap-1"
       >
         <span>Edit Templates</span>
         <Icon name="ph:arrow-right-bold" class="w-3 h-3 rtl:rotate-180" />
-      </NuxtLinkLocale>
+      </nuxt-link-locale>
     </div>
   </div>
 </template>

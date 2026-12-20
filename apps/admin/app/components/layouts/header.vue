@@ -130,31 +130,31 @@
               amr.mohamed@nilebus.eg
             </p>
           </div>
-          <NuxtLinkLocale
+          <nuxt-link-locale
             to="/profile"
             class="w-full flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium text-text-secondary hover:text-text-primary hover:bg-surface-1 dark:hover:bg-surface-2 transition-colors"
             @click="showUserMenu = false"
           >
             <Icon name="ph:user-circle-bold" class="w-4 h-4 text-text-muted" />
             Operator Profile
-          </NuxtLinkLocale>
-          <NuxtLinkLocale
+          </nuxt-link-locale>
+          <nuxt-link-locale
             to="/hub-preferences"
             class="w-full flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium text-text-secondary hover:text-text-primary hover:bg-surface-1 dark:hover:bg-surface-2 transition-colors"
             @click="showUserMenu = false"
           >
             <Icon name="ph:sliders-bold" class="w-4 h-4 text-text-muted" />
             Hub Preferences
-          </NuxtLinkLocale>
+          </nuxt-link-locale>
           <div class="my-1 border-t border-border/70" />
-          <NuxtLinkLocale
+          <nuxt-link-locale
             to="/auth/login"
             class="w-full flex items-center gap-2 px-3 py-1.5 rounded-lg text-xs font-medium text-rose-600 hover:bg-rose-50 dark:hover:bg-rose-950/40 transition-colors"
             @click="showUserMenu = false"
           >
             <Icon name="ph:sign-out-bold" class="w-4 h-4" />
             Sign Out
-          </NuxtLinkLocale>
+          </nuxt-link-locale>
         </div>
       </div>
     </div>

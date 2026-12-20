@@ -35,12 +35,12 @@
           <VCheckboxInput v-model="form.remember" wrapper-class="text-text-secondary">
             Keep me signed in on this device
           </VCheckboxInput>
-          <NuxtLinkLocale
+          <nuxt-link-locale
             to="/auth/forgot-password"
             class="font-semibold text-teal-700 dark:text-teal-300 hover:underline"
           >
             Forgot password?
-          </NuxtLinkLocale>
+          </nuxt-link-locale>
         </div>
 
         <VButton

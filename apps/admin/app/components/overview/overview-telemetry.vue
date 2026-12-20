@@ -14,13 +14,13 @@
       :footer="card.footer"
     >
       <template v-if="card.link" #footer-end>
-        <NuxtLinkLocale
+        <nuxt-link-locale
           :to="card.link"
           class="font-mono text-[11px] text-teal-700 dark:text-teal-300 hover:underline inline-flex items-center gap-1"
         >
           {{ card.linkLabel }}
           <Icon name="ph:arrow-right-bold" class="w-3 h-3 rtl:rotate-180" />
-        </NuxtLinkLocale>
+        </nuxt-link-locale>
       </template>
     </VStatCardWide>
   </div>

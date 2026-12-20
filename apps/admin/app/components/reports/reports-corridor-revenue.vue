@@ -39,13 +39,13 @@
       <span>
         ℹ Cairo-Alex accounts for {{ topShare }}% of total operator yield
       </span>
-      <NuxtLinkLocale
+      <nuxt-link-locale
         to="/revenue"
         class="text-accent-700 dark:text-accent-300 font-bold hover:underline flex items-center gap-1"
       >
         <span>View Detailed Route Matrix</span>
         <Icon name="ph:arrow-right-bold" class="w-3 h-3 rtl:rotate-180" />
-      </NuxtLinkLocale>
+      </nuxt-link-locale>
     </template>
   </reports-card>
 </template>

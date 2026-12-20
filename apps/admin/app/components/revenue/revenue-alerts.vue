@@ -54,13 +54,13 @@
     <footer
       class="pt-3 mt-auto border-t border-border/60 flex items-center justify-end text-[11px] font-mono"
     >
-      <NuxtLinkLocale
+      <nuxt-link-locale
         to="/pricing"
         class="text-accent-700 dark:text-accent-300 font-bold hover:underline flex items-center gap-1"
       >
         Configure Dynamic Yield
         <Icon name="ph:arrow-right-bold" class="w-3 h-3 rtl:rotate-180" />
-      </NuxtLinkLocale>
+      </nuxt-link-locale>
     </footer>
   </section>
 </template>

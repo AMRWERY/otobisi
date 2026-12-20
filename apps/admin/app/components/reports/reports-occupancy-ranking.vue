@@ -66,13 +66,13 @@
           {{ belowTarget }} corridors below target (&lt;{{ OCCUPANCY_TARGET }}%)
         </b>
       </span>
-      <NuxtLinkLocale
+      <nuxt-link-locale
         to="/pricing"
         class="text-accent-700 dark:text-accent-300 font-bold hover:underline flex items-center gap-1"
       >
         <span>Configure Dynamic Yield</span>
         <Icon name="ph:arrow-right-bold" class="w-3 h-3 rtl:rotate-180" />
-      </NuxtLinkLocale>
+      </nuxt-link-locale>
     </template>
   </reports-card>
 </template>

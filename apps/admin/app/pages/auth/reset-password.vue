@@ -59,13 +59,13 @@
           Update password
         </VButton>
 
-        <NuxtLinkLocale
+        <nuxt-link-locale
           to="/auth/login"
           class="flex items-center justify-center gap-1.5 text-xs font-semibold text-text-muted hover:text-text-primary"
         >
           <Icon name="ph:arrow-left-bold" class="w-3.5 h-3.5 rtl:rotate-180" />
           Back to sign in
-        </NuxtLinkLocale>
+        </nuxt-link-locale>
       </form>
     </template>
   </div>
