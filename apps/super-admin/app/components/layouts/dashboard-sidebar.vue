@@ -28,13 +28,13 @@
         aria-label="Expand sidebar"
         @click="toggleCollapse"
       >
-        <Icon name="ph:bus-fill" class="w-4 h-4" />
+        <img src="/svg/otobisi-logo.svg" alt="otobisi-logo" class="w-8 h-8">
       </button>
 
       <template v-else>
         <div class="flex items-center gap-3 min-w-0">
           <div :class="logoTileClass">
-            <Icon name="ph:bus-fill" class="w-4 h-4" />
+            <img src="/svg/otobisi-logo.svg" alt="otobisi-logo" class="w-8 h-8">
           </div>
           <div class="leading-tight truncate">
             <div
@@ -190,7 +190,7 @@ const { isMobileOpen, isCollapsed, closeMobile, toggleCollapse } =
 const compact = computed(() => isCollapsed.value && !isMobileOpen.value);
 
 const logoTileClass =
-  "w-8 h-8 shrink-0 rounded-lg flex items-center justify-center bg-indigo-600/10 dark:bg-indigo-500/10 border border-indigo-500/30 text-indigo-600 dark:text-indigo-300 cursor-pointer";
+  "w-11 h-11 shrink-0 rounded-lg flex items-center justify-center";
 
 const isItemActive = (to: string) => {
   // Items without a route yet (`to: ""`) are never active

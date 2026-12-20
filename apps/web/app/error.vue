@@ -321,7 +321,7 @@ const content = {
     description:
       "The station or page you're looking for might have moved, been renamed, or is temporarily out of service across Egypt's intercity transit network.",
     primaryLabel: "Back to Home & Search",
-    primaryIcon: "ph:bus-fill",
+    primaryIcon: "/svg/otobisi-logo.svg",
     retryingLabel: "Checking…",
   },
   offline: {
